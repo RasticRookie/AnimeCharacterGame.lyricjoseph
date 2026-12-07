@@ -1,18 +1,3 @@
-document.addEventListener('DOMContentLoaded', function() {
-
-if (parseFloat(q5a4.style.width) > parseFloat(peteTheCat.style.width)) {
-  q5a4.style.width = peteTheCat.style.width;
-
-  if (peteTheCat && q5a4) {
-    // Log the width values to see what they are
-    console.log("q5a4.style.width:", q5a4.style.width); // Should show the width value with units
-    console.log("peteTheCat.style.width:", peteTheCat.style.width); // Should show the width value with units
-
-   }
- }
-});
-var peteTheCat = document.getElementById("Pete");
-
 var Score1 = 0;
 var Score2 = 0; 
 var Score3 = 0; 
