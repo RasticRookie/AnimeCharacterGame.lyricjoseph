@@ -303,13 +303,13 @@ function updateResult() {
 function display() {
       if (Score1 > Score3 && Score1 > Score2 && Score1 > Score5 && Score1 > Score6) {
         result.innerHTML = "You are the YUJI ITADORI! While he isn't the brightest, his lethal combat skills totally make up for it. With Black Flash and the power of the indomitable human spirit, there is nothing he can't acheive. Yuji currently has more foe than friends, but will he prevail? Always! Want to feel like a tough, brave high schooler? Here's some merch to step into those cool red shoes!: ";
-        result.innerHTML += '<a "https://link.amazon/B08OkYHxc">Funko Pop</a> <a "https://link.amazon/B08ERTnfc">Plushie</a> <a https://link.amazon/B0f5cx4Dq>Plushie Pillow</a>'
+        result.innerHTML += '<a "https://link.amazon/B08OkYHxc" >Funko Pop</a> <a "https://link.amazon/B08ERTnfc" >Plushie</a> <a https://link.amazon/B0f5cx4Dq >Plushie Pillow</a>'
         console.log("You are a FOOL!");
       } 
       
       else if (Score2 > Score3 && Score2 > Score1 && Score2 > Score5 && Score2 > Score6) {
         result.innerHTML = "You are MINA ASHIDO! While her bubbly personality might mistake her as only a cutie pie, her acid powers are no joke. Sizzling through plastics and metals alike, she is one tough Pro-Hero! Her dance moves are epic and her kindness and bravery are second-best to none! She has grit and talent, perfect for UA High! Want to feel as cool as she looks? Here's some merch to reveal your own acide-like powers!: ";
-        result.innerHTML += "https://link.amazon/B0dRwqEo8 ; https://link.amazon/B0exGcES4 ; https://link.amazon/B0hJ2aRNf ; https://link.amazon/B0bYCctCO"
+        result.innerHTML += '<a "https://link.amazon/B0dRwqEo8" >Funko Pop</a> <a "https://link.amazon/B0exGcES4" >Collectible Figure</a> <a "https://link.amazon/B0bYCctCO" >Crewneck Sweater</a>'
         console.log("You are a FAIRY!");
       } 
       
