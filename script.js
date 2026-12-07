@@ -420,7 +420,7 @@ function display() {
 
         else if (Score5 > Score6 && Score1 > Score6 && Score2 > Score6 && Score3 > Score6 && Score5 == Score1 && Score5 == Score2 && Score5 == Score3 && Score1 == Score2 && Score1 == Score3 && Score2 == Score3) {
           result.innerHTML = "You are a NARUTO UZUMAKI! While you can't stop the 'sitting on the swing' flashbacks every other episode, you sure can't let anyone stop your dreams! You're relentless and courageous, ready to throw down at a second's notice. It's no wonder the Hidden Leaf didn't know what to do with you. Even while your...heh...'friend'...deserved to be left with his clan, you were in desperate pursuit and never gave up hope. Want to be a bird for your doomed yaoi? Here's some merch to truly get into that vibe! Dattabayo!!: ";
-          result.innerHTML += "https://link.amazon/B09mSNiya ; https://link.amazon/B0i0ZdWj6 ; https://link.amazon/B06PEuIoo"
+           result.innerHTML += '<a href = "https://link.amazon/B09mSNiya" >Jacket</a>; <a href = "https://link.amazon/B0i0ZdWj6" >Slippers</a>; <a href = "https://link.amazon/B06PEuIoo">Funko Pop</a>'
           console.log("You are a QUEEN!");
         } 
 
@@ -432,7 +432,7 @@ function display() {
 
   else {
     result.innerHTML = "You are SATORU GOJO! Everyone can't do something, except you of course, and you have unlimited abilities. Go figure, when your one true love went crazy over those without cursed energy. Darn monkeys. Everyone sees you as 'The One', but your students, who genuinely cherish you as a person. You have never stopped yourself from a sweet treat and can't help but being good at it all? Why's that your fault? Who knows! Six Eyes and Hallow Purple, am I right? heh...*crickets*...While you are limited on friends, you are never limited on hotness or silly/serious energy. Very powerful. Very tantalizing. Much aura, even though Sukuna still beat you to it. Want to embrace it? Here's some merch to feel just as painfully heroic!: ";
-    result.innerHTML += '<a href = "https://link.amazon/B03EJ7kML" > Necklace & Ring Jewlery Set</a>; <a href = "https://link.amazon/B03V1mDNO" >Plushie</a>; <a href = "https://link.amazon/B02NWhD3T">Funko Pop</a>'
+    result.innerHTML += '<a href = "https://link.amazon/B03EJ7kML" >Necklace & Ring Jewlery Set</a>; <a href = "https://link.amazon/B03V1mDNO" >Plushie</a>; <a href = "https://link.amazon/B02NWhD3T">Funko Pop</a>'
     console.log("SOmethings wrong...!");
   }
   
