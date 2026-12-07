@@ -431,8 +431,8 @@ function display() {
           } 
 
   else {
-    result.innerHTML = "You are SATORU GOJO! Everyone can't do something, exept you of course, and you have unlimited abilites. Go figure, when your one true love went crazy over those without cursed energy. Darn monkeys. Everyone sees you as 'The One', but your students, who genuinely cherish you as a person. You have never stopped yourself from a sweet treat and can't help but being good at it all? Why's that your fault? Who knows! Six Eyes and Purple Hallow, am I right? heh...*crickets*...While you are limited on friends, you are never limited on hotness or silly/serious energy. Very powerful. Very tantalizing. Much aura, even though Sukuna still beat you to it. Want to embrace it? Here's some merch to feel just as painfully heroic!:";
-    result.innerHTML += "<a https://link.amazon/B03EJ7kML ></a> ; <a https://link.amazon/B03V1mDNO ></a> ; <a https://link.amazon/B02NWhD3T> </a>"
+    result.innerHTML = "You are SATORU GOJO! Everyone can't do something, except you of course, and you have unlimited abilities. Go figure, when your one true love went crazy over those without cursed energy. Darn monkeys. Everyone sees you as 'The One', but your students, who genuinely cherish you as a person. You have never stopped yourself from a sweet treat and can't help but being good at it all? Why's that your fault? Who knows! Six Eyes and Hallow Purple, am I right? heh...*crickets*...While you are limited on friends, you are never limited on hotness or silly/serious energy. Very powerful. Very tantalizing. Much aura, even though Sukuna still beat you to it. Want to embrace it? Here's some merch to feel just as painfully heroic!:";
+    result.innerHTML += "<a herf = https://link.amazon/B03EJ7kML >Necklace & Ring Jewlery Set</a> ; <a herf = https://link.amazon/B03V1mDNO >Plushie</a> ; <a herf = https://link.amazon/B02NWhD3T>Funko Pop</a>"
     console.log("SOmethings wrong...!");
   }
   
