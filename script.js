@@ -398,20 +398,20 @@ function display() {
     }
 
       else if (Score5 > Score1 && Score6 > Score1 && Score2 > Score1 && Score3 > Score1 && Score5 == Score6 && Score5 == Score2 && Score5 == Score3 && Score6 == Score2 && Score6 == Score3 && Score2 == Score3) {
-        result.innerHTML = "You are GON FREECSS! After catching the biggest fish in the island, you were able to take the Hunter Exam, not knowing what adventures await you! With an open mind and even more open heart, it was impossible not to find a calmer best friend along the way! Your optimism will bring you far, so have hope! Want to feel like a true Hunter? Here's some merch to help you out!:"; 
-        result.innerHTML += "https://link.amazon/B06nU5pxx ; https://link.amazon/B041ygbM6 ; https://link.amazon/B0bWVM0Ot"
+        result.innerHTML = "You are GON FREECSS! After catching the biggest fish in the island, you were able to take the Hunter Exam, not knowing what adventures await you! With an open mind and even more open heart, it was impossible not to find a calmer best friend along the way! Your optimism will bring you far, so have hope! Want to feel like a true Hunter? Here's some merch to help you out!: "; 
+        result.innerHTML += '<a href = "https://link.amazon/B06nU5pxx">Plushie</a>; <a href = "https://link.amazon/B041ygbM6">Throw Blanket</a>; <a href = "https://link.amazon/B0bWVM0Ot">Funko Pop</a>'
         console.log("You are a DRAGON!");
       } 
 
         else if (Score5 > Score6 && Score1 > Score6 && Score2 > Score6 && Score3 > Score6 && Score5 == Score1 && Score5 == Score2 && Score5 == Score3 && Score1 == Score2 && Score1 == Score3 && Score2 == Score3) {
           result.innerHTML = "You are a NARUTO UZUMAKI! While you can't stop the 'sitting on the swing' flashbacks every other episode, you sure can't let anyone stop your dreams! You're relentless and courageous, ready to throw down at a second's notice. It's no wonder the Hidden Leaf didn't know what to do with you. Even while your...heh...'friend'...deserved to be left with his clan, you were in desperate pursuit and never gave up hope. Want to be a bird for your doomed yaoi? Here's some merch to truly get into that vibe! Dattabayo!!: ";
-           result.innerHTML += '<a href = "https://link.amazon/B09mSNiya" >Jacket</a>; <a href = "https://link.amazon/B0i0ZdWj6" >Slippers</a>; <a href = "https://link.amazon/B06PEuIoo">Funko Pop</a>'
+           result.innerHTML += '<a href = "https://link.amazon/B09mSNiya" >Jacket</a>; <a href = "https://link.amazon/B0i0ZdWj6" >Slippers</a>; <a href = "https://link.amazon/B06PEuIoo" >Funko Pop</a>'
           console.log("You are a QUEEN!");
         } 
 
           else if (Score6 > Score5 && Score1 > Score5 && Score2 > Score5 && Score3 > Score5 && Score5 == Score5 && Score6 == Score2 && Score6 == Score3 && Score1 == Score2 && Score1 == Score3 && Score2 == Score3) {
             result.innerHTML = "You are a BAKUGO KATSUKI! With a quirk as explosive as your personality, you were always meant to be our favorite anti-hero. It was inevitable and quite frankly, very needed in this school of sweetheart mini-heros. We need a little fire with a soft interior. So cool, not even death could keep you down, you were flying so fast there was no stopping you. You know what else didn't stop? That smile, joy to be the truest to yourself as you were relentless in pursuit of killing All for One. The man, the myth, the LEGEND! Want to feel some of those legendary vibes all over again? Here's some merch to really get your Kacchan Bakugo on!: ";
-            result.innerHTML += '<a href = "https://link.amazon/B089ICZio>Funko Pop</a>; <a href = "https://link.amazon/B01sbcTpL">Plushie</a>; <a href = "https://link.amazon/B0i3knF5h">Cutie Pillow</a>'
+            result.innerHTML += '<a href = "https://link.amazon/B089ICZio" >Funko Pop</a>; <a href = "https://link.amazon/B01sbcTpL" >Plushie</a>; <a href = "https://link.amazon/B0i3knF5h" >Cutie Pillow</a>'
             console.log("You are a NOMAD!");
           } 
 
