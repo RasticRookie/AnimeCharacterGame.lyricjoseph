@@ -9,9 +9,6 @@ body {
 img {
   max-width: 100%;
   height: auto;
-  flex-wrap: wrap;
-  display: flex;
-  gap: 10px;
   justify-content: center;
 }
 
@@ -39,10 +36,10 @@ h2 {
 /* STYLE FLEX CONTAINER */
 .question {
   display: flex;
-  justify-content: center;  /*
-  margin-top: 2em;
-  margin-bottom: 10em;
-  flex-wrap: wrap; */
+  justify-content: center; 
+  flex-wrap: wrap;
+  display: flex;
+  gap: 10px;
   
 }
 
