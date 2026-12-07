@@ -303,7 +303,7 @@ function updateResult() {
 function display() {
       if (Score1 > Score3 && Score1 > Score2 && Score1 > Score5 && Score1 > Score6) {
         result.innerHTML = "You are the YUJI ITADORI! While he isn't the brightest, his lethal combat skills totally make up for it. With Black Flash and the power of the indomitable human spirit, there is nothing he can't acheive. Yuji currently has more foe than friends, but will he prevail? Always! Want to feel like a tough, brave high schooler? Here's some merch to step into those cool red shoes!: ";
-        result.innerHTML += '<a "https://link.amazon/B08OkYHxc" >Funko Pop</a> <a "https://link.amazon/B08ERTnfc" >Plushie</a> <a https://link.amazon/B0f5cx4Dq >Plushie Pillow</a>'
+        result.innerHTML += '<a "https://link.amazon/B08OkYHxc" >Funko Pop</a> <a "https://link.amazon/B08ERTnfc" >Plushie</a> <a https://link.amazon/B0f5cx4Dq" >Plushie Pillow</a>'
         console.log("You are a FOOL!");
       } 
       
