@@ -33,26 +33,29 @@ h2 {
   
 }
 
-/* STYLE FLEX CONTAINER */
+/* QUESTION LAYOUT */
 .question {
-  display: flex;
-  justify-content: center; 
-  flex-wrap: wrap;
-  display: flex;
-  gap: 10px;
-  
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
 }
 
 /* STYLE IMAGES */
+/* IMAGE SIZE AND APPEARANCE */
 .answer-choice img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
   border-radius: 25px;
-  border: 12px solid black; 
+  border: 12px solid black;
+  box-sizing: border-box;
 }
 
 /* STYLE BUTTON */
 button { 
   color: black;
-   width: fit-content;
+  width: fit-content;
   background-color: #669d34;
   font-family: "Delius Swash Caps", sans-serif;
   border: 6px solid #0a4600;
@@ -62,20 +65,32 @@ button {
   font-weight: bold;
 }
 
+/* ANSWER BUTTONS */
+.answer-choice button {
+  width: 100%;
+  height: 80px;
+  box-sizing: border-box;
+  color: black;
+  background-color: #669d34;
+  font-family: "Delius Swash Caps", sans-serif;
+  border: 6px solid #0a4600;
+  border-radius: 10px;
+  font-size: 16px;
+  padding: 8px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
 .answer-choice {
-  align-items: center; 
-   display: flex;
+  display: flex;
   flex-direction: column;
-
-  /*
-  flex-direction: column;
-  justify-content: center; 
-  align-items: center; 
-  flex-wrap: wrap; 
-  gap: 10px; 
-  margin: 40px 0;  */
+  align-items: center;
+  width: 100%;
+  min-width: 0;
 }
+
 
 
 #displayResult {
@@ -88,6 +103,9 @@ button {
   padding: 5px;
   align-items: center;
 }
+
+
+
 
 // <uniquifier>: Use a unique and descriptive class name
 // <weight>: Use a value from 100 to 900
@@ -117,8 +135,15 @@ button {
   font-style: normal;
 }
 
-#q5a4 {
-  width: 180px;
+/* TABLET AND PHONE LAYOUT */
+@media screen and (max-width: 900px) {
+  .question {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body {
+    margin: 1em;
+  }
 }
 
 /*
@@ -144,3 +169,4 @@ button {
   visibility: visible;
   opacity: 1;
 }
+*/
