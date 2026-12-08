@@ -327,7 +327,7 @@ function display() {
   }
 
   else if (Score6 > Score1 && Score6 > Score2 && Score6 > Score5 && Score6 > Score3) {
-    result.innerHTML = "You are KILLUA ZOLDYCK! Even though we've heard about million times the way your family tortured you, that doesn't negate how you always manage to torturously eviscerate your opponent! With good styles, great skateboarding skills, and an even better bestfriend, you have it all figured out! What to feel just as cool, calm, and collected? Here's some merch to fill those tiny, yet powerful shoes!: ";
+    result.innerHTML = "You are KILLUA ZOLDYCK! Even though we've heard about a million times the way your family tortured you, that doesn't negate how you always manage to torturously eviscerate your opponent! With good styles, great skateboarding skills, and an even better bestfriend, you have it all figured out! Want to feel just as cool, calm, and collected? Here's some merch to fill those tiny, yet powerful shoes!: ";
     result.innerHTML += '<a href = "https://link.amazon/B0bVUCNLS" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0hFgCdM9" >Plushie Doll</a> ❤︎ <a href = "https://link.amazon/B0e7VRU6v" >Tee Shirt</a>'    
     console.log("You are a WIZARD!");
   }
@@ -370,7 +370,7 @@ function display() {
   }
 
   else if (Score2 > Score1 && Score2 > Score3 && Score2 > Score6 && Score5 > Score3 && Score5 > Score1 && Score5 > Score6 && Score2 == Score5) {
-    result.innerHTML = "You are EREN YEAGER! While world domination was not on anyone in Marley's bingo card, you still sought revenge that you created yourself. What a twist fate, am I right? Too prideful to fail and too stubborn to quit, you were once a dreaming boy who wanted to see the sea. You became a man that wanted to conquer those that wronged you. Mikasa had to use her last shred of dignity to end you, but your will lived on through every Colossal Titan that left a footprint. What a day it was! Want to embody the vibes of a true world conqueror, even in death? Here's some merch to curated such a vibe!: ";
+    result.innerHTML = "You are EREN YEAGER! While world domination was not on anyone in Marley's bingo card, you still sought revenge that you created yourself. What a twist of fate, am I right? Too prideful to fail and too stubborn to quit, you were once a dreaming boy who wanted to see the sea. You became a man that wanted to conquer those that wronged you. Mikasa had to use her last shred of dignity to end you, but your will lived on through every Colossal Titan that left a footprint. What a day it was! Want to embody the vibes of a true world conqueror, even in death? Here's some merch to curate such a vibe!: ";
     result.innerHTML += '<a href = "https://link.amazon/B02mSeufv" >Keychain</a> ❤︎ <a href = "https://link.amazon/B00QAIVwu" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0fGIUAyD" >Plushie Doll</a>'
     console.log("You are a CRIMINAL!");
   }
@@ -412,8 +412,8 @@ function display() {
           } 
 
   else {
-    result.innerHTML = "You are SATORU GOJO! Everyone can't do something, except you of course, and you have unlimited abilities. Go figure, when your one true love went crazy over those without cursed energy. Darn monkeys. Everyone sees you as 'The One', but your students, who genuinely cherish you as a person. You have never stopped yourself from a sweet treat and can't help but being good at it all? Why's that your fault? Who knows! Six Eyes and Hallow Purple, am I right? heh...*crickets*...While you are limited on friends, you are never limited on hotness or silly/serious energy. Very powerful. Very tantalizing. Much aura, even though Sukuna still beat you to it. Want to embrace it? Here's some merch to feel just as painfully heroic!: ";
-    result.innerHTML += '<a href = "https://link.amazon/B03EJ7kML" >Necklace & Ring Jewlry Set</a> ❤︎ <a href = "https://link.amazon/B03V1mDNO" >Plushie</a> ❤︎ <a href = "https://link.amazon/B02NWhD3T">Funko Pop</a>'
+    result.innerHTML = "You are SATORU GOJO! Everyone can't do something, except you of course, and you have unlimited abilities. Go figure, when your one true love went crazy over those without cursed energy. Darn monkeys. Everyone sees you as 'The One', but your students, who genuinely cherish you as a person. You have never stopped yourself from a sweet treat and can't help but being good at it all? Why's that your fault? Who knows! Six Eyes and Hollow Purple, am I right? heh...*crickets*...While you are limited on friends, you are never limited on hotness or silly/serious energy. Very powerful. Very tantalizing. Much aura, even though Sukuna still beat you to it. Want to embrace it? Here's some merch to feel just as painfully heroic!: ";
+    result.innerHTML += '<a href = "https://link.amazon/B03EJ7kML" >Necklace & Ring Jewelry Set</a> ❤︎ <a href = "https://link.amazon/B03V1mDNO" >Plushie</a> ❤︎ <a href = "https://link.amazon/B02NWhD3T">Funko Pop</a>'
     console.log("SOmethings wrong...!");
   }
   
