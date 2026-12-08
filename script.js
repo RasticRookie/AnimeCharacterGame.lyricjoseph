@@ -340,32 +340,27 @@ function display() {
 
   else if (Score1 > Score3 && Score1 > Score5 && Score1 > Score6 && Score2 > Score6 && Score2 > Score3 && Score2 > Score5 && Score1 == Score2) {
     result.innerHTML = "You are YUMEKO JIBAMI! This crazed gambler will stop at nothing for a good time, not particular on winning OR losing. She never cared, but does it for the love of the game. While you aren't too upset about loosing millions of yen, you sure like to make your opponents do so! Want to get your gambling freak on? Here's some merch to really get into that showdown mood!: ";
-    result.innerHTML += "https://link.amazon/B0iAOUgY0 ; https://link.amazon/B0fM8BVpz ; https://link.amazon/B00ensL5Z"
-    console.log("You are a WITCH!");
+    result.innerHTML += '<a href="https://link.amazon/B0iAOUgY0">Product 1</a> ❤︎ <a href="https://link.amazon/B0fM8BVpz">Product 2</a> ❤︎ <a href="https://link.amazon/B00ensL5Z">Product 3</a>';    console.log("You are a WITCH!");
   }
 
   else if (Score1 > Score2 && Score1 > Score5 && Score1 > Score6 && Score3 > Score6 && Score3 > Score2 && Score3 > Score5 && Score1 == Score3) {
     result.innerHTML = "You are LELOUCH LAMPEROUGE! You have begun a rebellion no army can stop, serious about revenge against Britannia! While you were once a novice, your advanced planning and coy nature has made you an indomitable threat to their regime! While there may be no hope for your love life, there is certainly some left to take down the head of state! Want to get into those rebellious vibes? Here's some merch to step into those shoes that are VERY hard to fill!: ";
-    result.innerHTML += "https://link.amazon/B04JNMkG3 ; https://link.amazon/B03AvTZgX ; https://link.amazon/B0bmQGKLp"
-    console.log("You are a CULT LEADER AGAINST THE KING!");
+    result.innerHTML += '<a href="https://link.amazon/B04JNMkG3">Product 1</a> ❤︎ <a href="https://link.amazon/B03AvTZgX">Product 2</a> ❤︎ <a href="https://link.amazon/B0bmQGKLp">Product 3</a>';    console.log("You are a CULT LEADER AGAINST THE KING!");
   }
 
   else if (Score3 > Score2 && Score3 > Score5 && Score3 > Score1 && Score6 > Score1 && Score6 > Score2 && Score6 > Score5 && Score6 == Score3) {
     result.innerHTML = "You are BOA HANCOCK! With great power comes great responsibility, something she knows dearly. With a beautiful face and perfect power to go with it, what can stop her? Maybe a rubber boy, but besides that you are beloved and take your duty for your kingdom very seriously. Want to feel just as romantical? Here's some merch to really embody that vibe!: ";
-    result.innerHTML += "https://link.amazon/B0amAu9XL ; https://link.amazon/B090OE8jI ; https://link.amazon/B098rfcmV"
-    console.log("You are a HUNTSMAN!");
+    result.innerHTML += '<a href="https://link.amazon/B0amAu9XL">Product 1</a> ❤︎ <a href="https://link.amazon/B090OE8jI">Product 2</a> ❤︎ <a href="https://link.amazon/B098rfcmV">Product 3</a>';    console.log("You are a HUNTSMAN!");
   }
 
   else if (Score5 > Score2 && Score5 > Score3 && Score5 > Score1 && Score6 > Score1 && Score6 > Score2 && Score6 > Score3 && Score6 == Score5) {
     result.innerHTML = "You are MONKEY D. LUFFY! Although your captain and crew are very new at this, you've decided to travel the world with them and explore. With your barbaric wisdom, you hope to be king of the pirates one day, the most free across the seas! Want to really get your Gum Gum No Mi on? Here's some merch to step into those silly flip flops once again!: ";
-    result.innerHTML += "https://link.amazon/B03lEbork ; https://link.amazon/B08KP4xn7 ; https://link.amazon/B0gOnl5lt"
-    console.log("You are a PIRATE!");
+    result.innerHTML += '<a href="https://link.amazon/B03lEbork">Product 1</a> ❤︎ <a href="https://link.amazon/B08KP4xn7">Product 2</a> ❤︎ <a href="https://link.amazon/B0gOnl5lt">Product 3</a>';    console.log("You are a PIRATE!");
   }
 
   else if (Score5 > Score2 && Score5 > Score3 && Score5 > Score6 && Score1 > Score6 && Score1 > Score2 && Score1 > Score3 && Score1 == Score5) {
     result.innerHTML = "You are NANA OSAKI! While your yuri was doomed from the start, your rock career wasn't. It's impossible to have your strawberry cake and eat it too, I guess. While times with Hachi was wonderful, you couldn't help but focus on yourself instead. Coming off as aloof, you're really just a jaded lover girl. How romantical. Want to get into the depth of your feels? Curate that vibe with some fire Nana merch!: ";
-    result.innerHTML += "https://link.amazon/B04qEVkSI ; https://link.amazon/B00B9zzmS ; https://link.amazon/B04nJkANO"
-    console.log("You are a MERMAID!");
+    result.innerHTML += '<a href="https://link.amazon/B04qEVkSI">Product 1</a> ❤︎ <a href="https://link.amazon/B00B9zzmS">Product 2</a> ❤︎ <a href="https://link.amazon/B04nJkANO">Product 3</a>';    console.log("You are a MERMAID!");
   }
 
   else if (Score1 > Score2 && Score1 > Score3 && Score1 > Score5 && Score6 > Score3 && Score6 > Score2 && Score6 > Score5 && Score1 == Score6) {
