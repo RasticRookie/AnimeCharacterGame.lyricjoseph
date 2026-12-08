@@ -303,7 +303,7 @@ function updateResult() {
 function display() {
       if (Score1 > Score3 && Score1 > Score2 && Score1 > Score5 && Score1 > Score6) {
         result.innerHTML = "You are the YUJI ITADORI! While he isn't the brightest, his lethal combat skills totally make up for it. With Black Flash and the power of the indomitable human spirit, there is nothing he can't achieve. Yuji currently has more foes than friends, but will he prevail? Always! Want to feel like a tough, brave high schooler? Here's some merch to step into those cool red shoes!: ";
-        result.innerHTML += '<a href= "https://link.amazon/B08OkYHxc" >Funko Pop</a> ❤︎ <a href= "https://link.amazon/B08ERTnfc" >Plushie</a> ❤︎ <a "href= https://link.amazon/B0f5cx4Dq" >Plushie Pillow</a>'
+        result.innerHTML += '<a href= "https://link.amazon/B08OkYHxc" >Funko Pop</a> ❤︎ <a href= "https://link.amazon/B08ERTnfc" >Plushie</a> ❤︎ <a href= "https://link.amazon/B0f5cx4Dq" >Plushie Pillow</a>'
         console.log("You are a FOOL!");
       } 
       
@@ -339,7 +339,7 @@ function display() {
   }
 
   else if (Score1 > Score3 && Score1 > Score5 && Score1 > Score6 && Score2 > Score6 && Score2 > Score3 && Score2 > Score5 && Score1 == Score2) {
-    result.innerHTML = "You are YUMEKO JIBAMI! This crazed gambler will stop at nothing for a good time, not particular on winning OR losing. She never cared, but does it for the love of the game. While you aren't too upset about loosing millions of yen, you sure like to make your opponents do so! Want to get your gambling freak on? Here's some merch to really get into that showdown mood!: ";
+    result.innerHTML = "You are YUMEKO JIBAMI! This crazed gambler will stop at nothing for a good time, not particular on winning OR losing. She never cared, but does it for the love of the game. While you aren't too upset about losing millions of yen, you sure like to make your opponents do so! Want to get your gambling freak on? Here's some merch to really get into that showdown mood!: ";
     result.innerHTML += '<a href="https://link.amazon/B0iAOUgY0">Plushie Doll</a> ❤︎ <a href="https://link.amazon/B0fM8BVpz">Nendoroid</a> ❤︎ <a href="https://link.amazon/B00ensL5Z">Key Chain</a>';    console.log("You are a WITCH!");
   }
 
@@ -365,31 +365,31 @@ function display() {
 
   else if (Score1 > Score2 && Score1 > Score3 && Score1 > Score5 && Score6 > Score3 && Score6 > Score2 && Score6 > Score5 && Score1 == Score6) {
     result.innerHTML = "You are SAIKI K! Hey there, no one is buying your 'I hate my friends' act, even with Nendo. If one thing's for certain and two for sure, you would do anything to save them as much as you love coffee jelly. While coming off as aloof, you're just shy and introverted is all. You try to swat people away like the cockroaches you hate, but deep down you love everyone in your life. What a guy! Want to feel those super secret superpower vibes all over again? Let's get you some swaggy Saiki merch to do just that!: ";
-    result.innerHTML += '<a "https://link.amazon/B0gkHSQRx" >Hoodie</a> ❤︎ <a href = "https://link.amazon/B03ujJyng" >Small Cosplay (Clips & Glasses)</a> ❤︎ <a href = "https://link.amazon/B02YVRXjI" >Plushie Doll</a>'
+    result.innerHTML += '<a href = "https://link.amazon/B0gkHSQRx" >Hoodie</a> ❤︎ <a href = "https://link.amazon/B03ujJyng" >Small Cosplay (Clips & Glasses)</a> ❤︎ <a href = "https://link.amazon/B02YVRXjI" >Plushie Doll</a>'
     console.log("You are a HARLOT!");
   }
 
   else if (Score2 > Score1 && Score2 > Score3 && Score2 > Score6 && Score5 > Score3 && Score5 > Score1 && Score5 > Score6 && Score2 == Score5) {
-    result.innerHTML = "You are EREN YEAGER! While world domination was not on anyone in Marley's bingo card, you still sought revenge that you created yourself. What a twist fate, am I right? Too prideful to fail and too stubborn to quit, you were once a dreaming boy who wanted to see the sea. You became a man that wanted to conquer those that wronged you. Mikasa had to use her last shred of dignity to end you, but your will lived on through every Colossal Titan that left a footprint. What a day it was! Want to embody the vibes of a true world conqueror, even in death? Here's some merch to currated such a vibe!: ";
+    result.innerHTML = "You are EREN YEAGER! While world domination was not on anyone in Marley's bingo card, you still sought revenge that you created yourself. What a twist fate, am I right? Too prideful to fail and too stubborn to quit, you were once a dreaming boy who wanted to see the sea. You became a man that wanted to conquer those that wronged you. Mikasa had to use her last shred of dignity to end you, but your will lived on through every Colossal Titan that left a footprint. What a day it was! Want to embody the vibes of a true world conqueror, even in death? Here's some merch to curated such a vibe!: ";
     result.innerHTML += '<a href = "https://link.amazon/B02mSeufv" >Keychain</a> ❤︎ <a href = "https://link.amazon/B00QAIVwu" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0fGIUAyD" >Plushie Doll</a>'
     console.log("You are a CRIMINAL!");
   }
 
   else if (Score2 > Score1 && Score2 > Score5 && Score2 > Score6 && Score3 > Score5 && Score3 > Score1 && Score3 > Score6 && Score2 == Score3) {
-    result.innerHTML = "You are IZUKU MIDORIYA! Almost defeating a sludge villian, conquering your childhood frienemy, and saving UA High with the help of your friends more than once, you really deserved that statue more than Monama. Nonetheless, you are revered as a hero without fail. Throughout highschool, you never failed to show kindness to the weakest and courage to the strongest. That takes guts. Takes heart. Takes a strong willpower they couldn't give you by eating hair. It was always there. Want to really step into those red shoes that are hard to fill? Here's some cool merch to embody that awesome vibe! Go Beyond!!: ";
+    result.innerHTML = "You are IZUKU MIDORIYA! Almost defeating a sludge villain, conquering your childhood frenemy, and saving UA High with the help of your friends more than once, you really deserved that statue more than Monoma. Nonetheless, you are revered as a hero without fail. Throughout high school, you never failed to show kindness to the weakest and courage to the strongest. That takes guts. Takes heart. Takes a strong willpower they couldn't give you by eating hair. It was always there. Want to really step into those red shoes that are hard to fill? Here's some cool merch to embody that awesome vibe! Go Beyond!!: ";
     result.innerHTML += '<a href = "https://link.amazon/B08nU9f9p" >Plushie Pillow</a> ❤︎ <a href = "https://link.amazon/B02bA3ZX3" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0hBKU7Dh" >Plushie Doll</a>'
     console.log("You are a !");
   }
 
   else if (Score5 > Score1 && Score5 > Score2 && Score5 > Score6 && Score3 > Score6 && Score3 > Score1 && Score3 > Score2 && Score5 == Score3) {
-    result.innerHTML = "You are YOR FORGER! As a cute government official by day and dangerous assassin by night, you will stop at nothing to protect your family. Shyly taking over your husband's heart without the power of food, you are truly a sweet lover girl. Yor Forger, AKA Thorn Princess, has a body count worst than King Von himself! Yikes! Want to step into those scary yet elegant shoes? Here's so merch to do just that!: ";
+    result.innerHTML = "You are YOR FORGER! As a cute government official by day and dangerous assassin by night, you will stop at nothing to protect your family. Shyly taking over your husband's heart without the power of food, you are truly a sweet lover girl. Yor Forger, AKA Thorn Princess, has a body count worse than King Von himself! Yikes! Want to step into those scary yet elegant shoes? Here's some merch to do just that!: ";
     result.innerHTML += '<a href = "https://link.amazon/B02Lj2Bxd" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B06WCmh1W" >Crossbody Bag</a> ❤︎ <a href = "https://link.amazon/B0fWUwLjL" >Plushie Pillow</a>'
     console.log("You are a GNOME!");
   }
 
     else if (Score5 > Score3 && Score6 > Score3 && Score2 > Score3 && Score1 > Score3 && Score5 == Score6 && Score5 == Score2 && Score5 == Score1 && Score6 == Score2 && Score6 == Score1 && Score2 == Score1) {
       result.innerHTML = "You are PIRATE HUNTER ZORO! He is a fearless swordsman, bravely conquering the seas with his international friends and crew, but make no mistake. His one eye is still good enough to slash someone down. There is no person in the world more loyal to your captain and more dedicated to your dreams. Want to really feel the power of all three swords? Here's some merch to make you feel more like this rebel who conquers the seas!: ";
-      result.innerHTML += '<a href = "https://link.amazon/B0iPvgi2t" >Funk Pop</a> ❤︎ <a href = "https://link.amazon/B0dFSlqRB" >Beanie</a> ❤︎ <a href = "https://link.amazon/B0gCkiqd5" >Plushie</a>' 
+      result.innerHTML += '<a href = "https://link.amazon/B0iPvgi2t" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0dFSlqRB" >Beanie</a> ❤︎ <a href = "https://link.amazon/B0gCkiqd5" >Plushie</a>' 
       console.log("You are a FEARLESS SWORDSMAN!");
     }
 
@@ -406,14 +406,14 @@ function display() {
         } 
 
           else if (Score6 > Score5 && Score1 > Score5 && Score2 > Score5 && Score3 > Score5 && Score5 == Score5 && Score6 == Score2 && Score6 == Score3 && Score1 == Score2 && Score1 == Score3 && Score2 == Score3) {
-            result.innerHTML = "You are a BAKUGO KATSUKI! With a quirk as explosive as your personality, you were always meant to be our favorite anti-hero. It was inevitable and quite frankly, very needed in this school of sweetheart mini-heros. We need a little fire with a soft interior. So cool, not even death could keep you down, you were flying so fast there was no stopping you. You know what else didn't stop? That smile, joy to be the truest to yourself as you were relentless in pursuit of killing All for One. The man, the myth, the LEGEND! Want to feel some of those legendary vibes all over again? Here's some merch to really get your Kacchan Bakugo on!: ";
+            result.innerHTML = "You are a BAKUGO KATSUKI! With a quirk as explosive as your personality, you were always meant to be our favorite anti-hero. It was inevitable and quite frankly, very needed in this school of sweetheart mini-heroes. We need a little fire with a soft interior. So cool, not even death could keep you down, you were flying so fast there was no stopping you. You know what else didn't stop? That smile, joy to be the truest to yourself as you were relentless in pursuit of killing All for One. The man, the myth, the LEGEND! Want to feel some of those legendary vibes all over again? Here's some merch to really get your Kacchan Bakugo on!: ";
             result.innerHTML += '<a href = "https://link.amazon/B089ICZio" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B01sbcTpL" >Plushie</a> ❤︎ <a href = "https://link.amazon/B0i3knF5h" >Cutie Pillow</a>'
             console.log("You are a NOMAD!");
           } 
 
   else {
     result.innerHTML = "You are SATORU GOJO! Everyone can't do something, except you of course, and you have unlimited abilities. Go figure, when your one true love went crazy over those without cursed energy. Darn monkeys. Everyone sees you as 'The One', but your students, who genuinely cherish you as a person. You have never stopped yourself from a sweet treat and can't help but being good at it all? Why's that your fault? Who knows! Six Eyes and Hallow Purple, am I right? heh...*crickets*...While you are limited on friends, you are never limited on hotness or silly/serious energy. Very powerful. Very tantalizing. Much aura, even though Sukuna still beat you to it. Want to embrace it? Here's some merch to feel just as painfully heroic!: ";
-    result.innerHTML += '<a href = "https://link.amazon/B03EJ7kML" >Necklace & Ring Jewlery Set</a> ❤︎ <a href = "https://link.amazon/B03V1mDNO" >Plushie</a> ❤︎ <a href = "https://link.amazon/B02NWhD3T">Funko Pop</a>'
+    result.innerHTML += '<a href = "https://link.amazon/B03EJ7kML" >Necklace & Ring Jewlry Set</a> ❤︎ <a href = "https://link.amazon/B03V1mDNO" >Plushie</a> ❤︎ <a href = "https://link.amazon/B02NWhD3T">Funko Pop</a>'
     console.log("SOmethings wrong...!");
   }
   
