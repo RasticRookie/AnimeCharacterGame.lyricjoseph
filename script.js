@@ -309,13 +309,13 @@ function display() {
       
       else if (Score2 > Score3 && Score2 > Score1 && Score2 > Score5 && Score2 > Score6) {
         result.innerHTML = "You are MINA ASHIDO! While her bubbly personality might mistake her as only a cutie pie, her acid powers are no joke. Sizzling through plastics and metals alike, she is one tough Pro-Hero! Her dance moves are epic and her kindness and bravery are second-best to none! She has grit and talent, perfect for UA High! Want to feel as cool as she looks? Here's some merch to reveal your own acide-like powers!: ";
-        result.innerHTML += '<a href = "https://link.amazon/B0dRwqEo8" >Funko Pop</a> ❤︎ <a href= "https://link.amazon/B0exGcES4" >Collectible Figure</a> ❤︎ <a href= "https://link.amazon/B0bYCctCO" >Crewneck Sweater</a>'
+        result.innerHTML += '<a href = "https://link.amazon/B0dRwqEo8" >Long Socks</a> ❤︎ <a href= "https://link.amazon/B0exGcES4" >Collectible Figure</a> ❤︎ <a href= "https://link.amazon/B0bYCctCO" >Crewneck Sweater</a>'
         console.log("You are a FAIRY!");
       } 
       
       else if (Score3 > Score1 && Score3 > Score2 && Score3 > Score5 && Score3 > Score6) {
     result.innerHTML = "You are L LAWLIET! While your detective skills are simply impeccable, you couldn't survive due to plot armor. Nonetheless, you have excellent inquiry abilities and a strange affinity for sweet treats! How's that for a real detective? Even with terrible posture and clothes, you still manage to get the job down and done! Want to be a little more in his non-existent shoes? Here's some fun merch to really get going on that detective mission!: ";
-    result.innerHTML += '<a href = "https://link.amazon/B054dsJzl"></a> ❤︎ <a href = "https://link.amazon/B0cczz1Gy" ></a> ❤︎ <a href = "https://link.amazon/B04qD3Tsl></a>'    
+    result.innerHTML += '<a href = "https://link.amazon/B054dsJzl"></a> ❤︎ <a href = "https://link.amazon/B0cczz1Gy" >Pendant Necklace</a> ❤︎ <a href = "https://link.amazon/B04qD3Tsl >Collectible Figure</a>'    
     console.log("You are a CUTIE!");
   }
 
@@ -387,13 +387,13 @@ function display() {
 
   else if (Score5 > Score1 && Score5 > Score2 && Score5 > Score6 && Score3 > Score6 && Score3 > Score1 && Score3 > Score2 && Score5 == Score3) {
     result.innerHTML = "You are YOR FORGER! As a cute government official by day and dangerous assassin by night, you will stop at nothing to protect your family. Shyly taking over your husband's heart without the power of food, you are truly a sweet lover girl. Yor Forger, AKA Thorn Princess, has a body count worst than King Von himself! Yikes! Want to step into those scary yet elegant shoes? Here's so merch to do just that!: ";
-    result.innerHTML += "https://link.amazon/B02Lj2Bxd ; https://link.amazon/B06WCmh1W ; https://link.amazon/B0fWUwLjL"
+    result.innerHTML += '<a href = "https://link.amazon/B02Lj2Bxd" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B06WCmh1W" >Crossbody Bag</a> ❤︎ <a href = "https://link.amazon/B0fWUwLjL">Plushie Pillow</a>'
     console.log("You are a GNOME!");
   }
 
     else if (Score5 > Score3 && Score6 > Score3 && Score2 > Score3 && Score1 > Score3 && Score5 == Score6 && Score5 == Score2 && Score5 == Score1 && Score6 == Score2 && Score6 == Score1 && Score2 == Score1) {
       result.innerHTML = "You are PIRATE HUNTER ZORO! He is a fearless swordsman, bravely conquering the seas with his international friends and crew, but make no mistake. His one eye is still good enough to slash someone down. There is no person in the world more loyal to your captain and more dedicated to your dreams. Want to really feel the power of all three swords? Here's some merch to make you feel more like this rebel who conquers the seas!: ";
-      result.innerHTML += '<a href = "https://link.amazon/B0iPvgi2t">Funk Pop</a> ❤︎ <a href = "https://link.amazon/B0dFSlqRB">Beanie</a> ❤︎ <a href = "https://link.amazon/B0gCkiqd5">Plushie</a>'
+      result.innerHTML += '<a href = "https://link.amazon/B0iPvgi2t">Funk Pop</a> ❤︎ <a href = "https://link.amazon/B0dFSlqRB">Beanie</a> ❤︎ <a href = "https://link.amazon/B0gCkiqd5">Plushie</a>' 
       console.log("You are a FEARLESS SWORDSMAN!");
     }
 
