@@ -370,7 +370,7 @@ function display() {
 
   else if (Score1 > Score2 && Score1 > Score3 && Score1 > Score5 && Score6 > Score3 && Score6 > Score2 && Score6 > Score5 && Score1 == Score6) {
     result.innerHTML = "You are SAIKI K! Hey there, no one is buying your 'I hate my friends' act, even with Nendo. If one thing's for certain and two for sure, you would do anything to save them as much as you love coffee jelly. While coming off as aloof, you're just shy and introverted is all. You try to swat people away like the cockroaches you hate, but deep down you love everyone in your life. What a guy! Want to feel those super secret superpower vibes all over again? Let's get you some swaggy Saiki merch to do just that!: ";
-    result.innerHTML += "https://link.amazon/B0gkHSQRx ; https://link.amazon/B03ujJyng ; https://link.amazon/B02YVRXjI"
+    result.innerHTML += '<a https://link.amazon/B0gkHSQRx" >Hoodie</a> ❤︎ <a href = "https://link.amazon/B03ujJyng" >Small Cosplay (Clips & Glasses)</a> ❤︎ <a href = "https://link.amazon/B02YVRXjI">Plushie Doll</a>'
     console.log("You are a HARLOT!");
   }
 
