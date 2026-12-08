@@ -302,13 +302,13 @@ function updateResult() {
 
 function display() {
       if (Score1 > Score3 && Score1 > Score2 && Score1 > Score5 && Score1 > Score6) {
-        result.innerHTML = "You are the YUJI ITADORI! While he isn't the brightest, his lethal combat skills totally make up for it. With Black Flash and the power of the indomitable human spirit, there is nothing he can't acheive. Yuji currently has more foe than friends, but will he prevail? Always! Want to feel like a tough, brave high schooler? Here's some merch to step into those cool red shoes!: ";
+        result.innerHTML = "You are the YUJI ITADORI! While he isn't the brightest, his lethal combat skills totally make up for it. With Black Flash and the power of the indomitable human spirit, there is nothing he can't achieve. Yuji currently has more foes than friends, but will he prevail? Always! Want to feel like a tough, brave high schooler? Here's some merch to step into those cool red shoes!: ";
         result.innerHTML += '<a href= "https://link.amazon/B08OkYHxc" >Funko Pop</a> ❤︎ <a href= "https://link.amazon/B08ERTnfc" >Plushie</a> ❤︎ <a "href= https://link.amazon/B0f5cx4Dq" >Plushie Pillow</a>'
         console.log("You are a FOOL!");
       } 
       
       else if (Score2 > Score3 && Score2 > Score1 && Score2 > Score5 && Score2 > Score6) {
-        result.innerHTML = "You are MINA ASHIDO! While her bubbly personality might mistake her as only a cutie pie, her acid powers are no joke. Sizzling through plastics and metals alike, she is one tough Pro-Hero! Her dance moves are epic and her kindness and bravery are second-best to none! She has grit and talent, perfect for UA High! Want to feel as cool as she looks? Here's some merch to reveal your own acide-like powers!: ";
+        result.innerHTML = "You are MINA ASHIDO! While her bubbly personality might mistake her as only a cutie pie, her acid powers are no joke. Sizzling through plastics and metals alike, she is one tough Pro-Hero! Her dance moves are epic and her kindness and bravery are second-best to none! She has grit and talent, perfect for UA High! Want to feel as cool as she looks? Here's some merch to reveal your own acid-like powers!: ";
         result.innerHTML += '<a href = "https://link.amazon/B0dRwqEo8" >Funko Pop</a> ❤︎ <a href= "https://link.amazon/B0exGcES4" >Collectible Figure</a> ❤︎ <a href= "https://link.amazon/B0bYCctCO" >Crewneck Sweater</a>'
         console.log("You are a FAIRY!");
       } 
@@ -320,38 +320,38 @@ function display() {
   }
 
   else if (Score5 > Score1 && Score5 > Score2 && Score5 > Score3 && Score5 > Score6) {
-    result.innerHTML = "You are the EIJIRO KIRISHIMA! With a full-body rocky exterior and mushy, sweet interior, can you do wrong? With even the most unsweet guy at your side, you melt the hearts of all UA High. Even all of Tokyo! While still spending tons on hair dye, this phenomenon of a Pro-Hero CAN afford it! Ha! Want to experience the awesome manliness of Eijio Kirishima again? Here's some great merch to do just that!: ";
+    result.innerHTML = "You are the EIJIRO KIRISHIMA! With a full-body rocky exterior and mushy, sweet interior, can you do wrong? With even the most unsweet guy at your side, you melt the hearts of all UA High. Even all of Tokyo! While still spending tons on hair dye, this phenomenon of a Pro-Hero CAN afford it! Ha! Want to experience the awesome manliness of Eijiro Kirishima again? Here's some great merch to do just that!: ";
     result.innerHTML += '<a href = "https://link.amazon/B01Z2sM4i" >Plushie Doll</a> ❤︎ <a href = "https://link.amazon/B0ixGdDid" >Pendant Necklace</a> ❤︎ <a href = "https://link.amazon/B07v95a1U" >Super Red Hair Dye</a>'    
 
     console.log("You are a  ROYAL ADVISOR!");
   }
 
   else if (Score6 > Score1 && Score6 > Score2 && Score6 > Score5 && Score6 > Score3) {
-    result.innerHTML = "You are KILLUA ZOLDYCK! Even though we've head about million times the way your family tortured you, that doesn't negate how you always manage to torturously evicerate your opponent! With good styles, great skateboaring skills, and an even better bestfriend, you have it all figured out! What to feel just as cool, calm, and collected? Here's some merch to fill those tiny, yet powerful shoes!: ";
+    result.innerHTML = "You are KILLUA ZOLDYCK! Even though we've heard about million times the way your family tortured you, that doesn't negate how you always manage to torturously eviscerate your opponent! With good styles, great skateboarding skills, and an even better bestfriend, you have it all figured out! What to feel just as cool, calm, and collected? Here's some merch to fill those tiny, yet powerful shoes!: ";
     result.innerHTML += '<a href = "https://link.amazon/B0bVUCNLS" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0hFgCdM9" >Plushie Doll</a> ❤︎ <a href = "https://link.amazon/B0e7VRU6v" >Tee Shirt</a>'    
     console.log("You are a WIZARD!");
   }
 
   else if (Score6 > Score1 && Score6 > Score5 && Score6 > Score3 && Score2 > Score1 && Score2 > Score3 && Score2 > Score5 && Score6 == Score2) {
-    result.innerHTML = "You are SASUKE UCHIHA! Your dark, borading aura is more intimidating than that of your skills! While very aloof and scary, you have an affinity for a certain blonde bird-ish boy who just can't get enough of you. Nonetheless, there is hope for the Hidden Leaf you may return. Want to step into that aloof, brooding aura? Here's some merch to be just as calculated and calm!: ";
+    result.innerHTML = "You are SASUKE UCHIHA! Your dark, brooding aura is more intimidating than that of your skills! While very aloof and scary, you have an affinity for a certain blonde bird-ish boy who just can't get enough of you. Nonetheless, there is hope for the Hidden Leaf you may return. Want to step into that aloof, brooding aura? Here's some merch to be just as calculated and calm!: ";
     result.innerHTML += '<a href="https://link.amazon/B02hVJAgZ">Build Sasuke!</a> ❤︎ <a href="https://link.amazon/B05DD3nx6">Lamp</a> ❤︎ <a href="https://link.amazon/B0h4tGdPa">Funko Pop</a>';    
     console.log("You are an EXPERT TOURTURER for CRIMINALS!!");
   }
 
   else if (Score1 > Score3 && Score1 > Score5 && Score1 > Score6 && Score2 > Score6 && Score2 > Score3 && Score2 > Score5 && Score1 == Score2) {
-    result.innerHTML = "You are YUMEKO JIBAMI! This crazed gambler will stop at nothing for a good time, not particular on winning OR loosing. She never cared, but does it for the love of the game. While you aren't too upset about loosing millions of yen, you sure like to make your opponents do so! Want to get your gambling freak on? Here's some merch to really get into that showdown mood!: ";
+    result.innerHTML = "You are YUMEKO JIBAMI! This crazed gambler will stop at nothing for a good time, not particular on winning OR losing. She never cared, but does it for the love of the game. While you aren't too upset about loosing millions of yen, you sure like to make your opponents do so! Want to get your gambling freak on? Here's some merch to really get into that showdown mood!: ";
     result.innerHTML += "https://link.amazon/B0iAOUgY0 ; https://link.amazon/B0fM8BVpz ; https://link.amazon/B00ensL5Z"
     console.log("You are a WITCH!");
   }
 
   else if (Score1 > Score2 && Score1 > Score5 && Score1 > Score6 && Score3 > Score6 && Score3 > Score2 && Score3 > Score5 && Score1 == Score3) {
-    result.innerHTML = "You are LELOUCH LAMPAROUGE! You have begun a rebellion no army can stop, serious about revenge against Britannia! While you were once a novice, your advanced planning and coy nature has made you an indomitable threat to their regime! While there may be no hope for your love life, there is certainly some left to take down the head of state! Want to get into those rebellious vibes? Here's some merch to step into those shoes that are VERY hard to fill!: ";
+    result.innerHTML = "You are LELOUCH LAMPEROUGE! You have begun a rebellion no army can stop, serious about revenge against Britannia! While you were once a novice, your advanced planning and coy nature has made you an indomitable threat to their regime! While there may be no hope for your love life, there is certainly some left to take down the head of state! Want to get into those rebellious vibes? Here's some merch to step into those shoes that are VERY hard to fill!: ";
     result.innerHTML += "https://link.amazon/B04JNMkG3 ; https://link.amazon/B03AvTZgX ; https://link.amazon/B0bmQGKLp"
     console.log("You are a CULT LEADER AGAINST THE KING!");
   }
 
   else if (Score3 > Score2 && Score3 > Score5 && Score3 > Score1 && Score6 > Score1 && Score6 > Score2 && Score6 > Score5 && Score6 == Score3) {
-    result.innerHTML = "You are BOA HANCOCK! With great power comes great responsibility, something she knows dearly. With a beautiful face and perfect power to go with it, what can stop her? Maybe a rubber boy, but besides that you are beloved and take your duty for your kindgom very seriously. Want to feel just as romanitcal? Here's some merch to really embody that vibe!: ";
+    result.innerHTML = "You are BOA HANCOCK! With great power comes great responsibility, something she knows dearly. With a beautiful face and perfect power to go with it, what can stop her? Maybe a rubber boy, but besides that you are beloved and take your duty for your kingdom very seriously. Want to feel just as romantical? Here's some merch to really embody that vibe!: ";
     result.innerHTML += "https://link.amazon/B0amAu9XL ; https://link.amazon/B090OE8jI ; https://link.amazon/B098rfcmV"
     console.log("You are a HUNTSMAN!");
   }
@@ -363,7 +363,7 @@ function display() {
   }
 
   else if (Score5 > Score2 && Score5 > Score3 && Score5 > Score6 && Score1 > Score6 && Score1 > Score2 && Score1 > Score3 && Score1 == Score5) {
-    result.innerHTML = "You are NANA OSAKI! While your yuri was doomed from the start, your rock career wasn't. It's impossible to have your strawberry cake and eat it too, I guess. While times with Hachi was wonderful, you couldn't help but focus on yourself instead. Coming off as aloof, you're really just a jaded lover girl. How romantical. Want to get into the depth of your feels? Currate that vibe with some fire Nana merch!: ";
+    result.innerHTML = "You are NANA OSAKI! While your yuri was doomed from the start, your rock career wasn't. It's impossible to have your strawberry cake and eat it too, I guess. While times with Hachi was wonderful, you couldn't help but focus on yourself instead. Coming off as aloof, you're really just a jaded lover girl. How romantical. Want to get into the depth of your feels? Curate that vibe with some fire Nana merch!: ";
     result.innerHTML += "https://link.amazon/B04qEVkSI ; https://link.amazon/B00B9zzmS ; https://link.amazon/B04nJkANO"
     console.log("You are a MERMAID!");
   }
@@ -375,7 +375,7 @@ function display() {
   }
 
   else if (Score2 > Score1 && Score2 > Score3 && Score2 > Score6 && Score5 > Score3 && Score5 > Score1 && Score5 > Score6 && Score2 == Score5) {
-    result.innerHTML = "You are EREN YEAGER! While world domination was not on anyone in Marley's bingo card, you still sought revenge that you created yourself. What a twist fate, am I right? Too prideful to fail and too stubborn to quit, you were once a dreaming boy who wanted to see the sea. You became a man that wanted to conquer those that wronged you. Mikaska had to use her last shread of dignity to end you, but your will lived on through every Colossal Titan that left a footprint. What a day it was! Want to embody the vibes of a true world conqueror, even in death? Here's some merch to currated such a vibe!: ";
+    result.innerHTML = "You are EREN YEAGER! While world domination was not on anyone in Marley's bingo card, you still sought revenge that you created yourself. What a twist fate, am I right? Too prideful to fail and too stubborn to quit, you were once a dreaming boy who wanted to see the sea. You became a man that wanted to conquer those that wronged you. Mikasa had to use her last shred of dignity to end you, but your will lived on through every Colossal Titan that left a footprint. What a day it was! Want to embody the vibes of a true world conqueror, even in death? Here's some merch to currated such a vibe!: ";
     result.innerHTML += '<a href = "https://link.amazon/B02mSeufv" >Keychain</a> ❤︎ <a href = "https://link.amazon/B00QAIVwu" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0fGIUAyD" >Plushie Doll</a>'
     console.log("You are a CRIMINAL!");
   }
@@ -410,7 +410,7 @@ function display() {
           console.log("You are a QUEEN!");
         } 
 
-          else if (Score6 > Score5 && Score1 > Score5 && Score2 > Score5 && Score3 > Score5 && Score5 == Score4 && Score6 == Score2 && Score6 == Score3 && Score1 == Score2 && Score1 == Score3 && Score2 == Score3) {
+          else if (Score6 > Score5 && Score1 > Score5 && Score2 > Score5 && Score3 > Score5 && Score5 == Score5 && Score6 == Score2 && Score6 == Score3 && Score1 == Score2 && Score1 == Score3 && Score2 == Score3) {
             result.innerHTML = "You are a BAKUGO KATSUKI! With a quirk as explosive as your personality, you were always meant to be our favorite anti-hero. It was inevitable and quite frankly, very needed in this school of sweetheart mini-heros. We need a little fire with a soft interior. So cool, not even death could keep you down, you were flying so fast there was no stopping you. You know what else didn't stop? That smile, joy to be the truest to yourself as you were relentless in pursuit of killing All for One. The man, the myth, the LEGEND! Want to feel some of those legendary vibes all over again? Here's some merch to really get your Kacchan Bakugo on!: ";
             result.innerHTML += '<a href = "https://link.amazon/B089ICZio" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B01sbcTpL" >Plushie</a> ❤︎ <a href = "https://link.amazon/B0i3knF5h" >Cutie Pillow</a>'
             console.log("You are a NOMAD!");
