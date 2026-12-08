@@ -309,19 +309,20 @@ function display() {
       
       else if (Score2 > Score3 && Score2 > Score1 && Score2 > Score5 && Score2 > Score6) {
         result.innerHTML = "You are MINA ASHIDO! While her bubbly personality might mistake her as only a cutie pie, her acid powers are no joke. Sizzling through plastics and metals alike, she is one tough Pro-Hero! Her dance moves are epic and her kindness and bravery are second-best to none! She has grit and talent, perfect for UA High! Want to feel as cool as she looks? Here's some merch to reveal your own acide-like powers!: ";
-        result.innerHTML += '<a href = "https://link.amazon/B0dRwqEo8" >Long Socks</a> ❤︎ <a href= "https://link.amazon/B0exGcES4" >Collectible Figure</a> ❤︎ <a href= "https://link.amazon/B0bYCctCO" >Crewneck Sweater</a>'
+        result.innerHTML += '<a href = "https://link.amazon/B0dRwqEo8" >Funko Pop</a> ❤︎ <a href= "https://link.amazon/B0exGcES4" >Collectible Figure</a> ❤︎ <a href= "https://link.amazon/B0bYCctCO" >Crewneck Sweater</a>'
         console.log("You are a FAIRY!");
       } 
       
       else if (Score3 > Score1 && Score3 > Score2 && Score3 > Score5 && Score3 > Score6) {
     result.innerHTML = "You are L LAWLIET! While your detective skills are simply impeccable, you couldn't survive due to plot armor. Nonetheless, you have excellent inquiry abilities and a strange affinity for sweet treats! How's that for a real detective? Even with terrible posture and clothes, you still manage to get the job down and done! Want to be a little more in his non-existent shoes? Here's some fun merch to really get going on that detective mission!: ";
-    result.innerHTML += '<a href = "https://link.amazon/B054dsJzl"></a> ❤︎ <a href = "https://link.amazon/B0cczz1Gy" >Pendant Necklace</a> ❤︎ <a href = "https://link.amazon/B04qD3Tsl >Collectible Figure</a>'    
+    result.innerHTML += '<a href = "https://link.amazon/B054dsJzl">Long Socks</a> ❤︎ <a href = "https://link.amazon/B0cczz1Gy" >Pendant Necklace</a> ❤︎ <a href = "https://link.amazon/B04qD3Tsl >Collectible Figure</a>'    
     console.log("You are a CUTIE!");
   }
 
   else if (Score5 > Score1 && Score5 > Score2 && Score5 > Score3 && Score5 > Score6) {
     result.innerHTML = "You are the EIJIRO KIRISHIMA! With a full-body rocky exterior and mushy, sweet interior, can you do wrong? With even the most unsweet guy at your side, you melt the hearts of all UA High. Even all of Tokyo! While still spending tons on hair dye, this phenomenon of a Pro-Hero CAN afford it! Ha! Want to experience the awesome manliness of Eijio Kirishima again? Here's some great merch to do just that!: ";
-    result.innerHTML += "https://link.amazon/B01Z2sM4i ; https://link.amazon/B0guHW4kH ; https://link.amazon/B07v95a1U"
+    result.innerHTML += '<a href = "https://link.amazon/B01Z2sM4i">Plushie Doll</a> ❤︎ <a href = "https://link.amazon/B0ixGdDid" >Pendant Necklace</a> ❤︎ <a href = "https://link.amazon/B07v95a1U >Super Red Hair Dye</a>'    
+
     console.log("You are a  ROYAL ADVISOR!");
   }
 
