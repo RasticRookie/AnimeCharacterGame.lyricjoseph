@@ -303,7 +303,7 @@ function updateResult() {
 function display() {
       if (Score1 > Score3 && Score1 > Score2 && Score1 > Score5 && Score1 > Score6) {
         result.innerHTML = "You are the YUJI ITADORI! While he isn't the brightest, his lethal combat skills totally make up for it. With Black Flash and the power of the indomitable human spirit, there is nothing he can't acheive. Yuji currently has more foe than friends, but will he prevail? Always! Want to feel like a tough, brave high schooler? Here's some merch to step into those cool red shoes!: ";
-        result.innerHTML += '<a href= "https://link.amazon/B08OkYHxc" >Funko Pop</a> ❤︎ <a href= "https://link.amazon/B08ERTnfc" >Plushie</a> ❤︎ <a href= https://link.amazon/B0f5cx4Dq" >Plushie Pillow</a>'
+        result.innerHTML += '<a href= "https://link.amazon/B08OkYHxc" >Funko Pop</a> ❤︎ <a href= "https://link.amazon/B08ERTnfc" >Plushie</a> ❤︎ <a "href= https://link.amazon/B0f5cx4Dq" >Plushie Pillow</a>'
         console.log("You are a FOOL!");
       } 
       
@@ -315,26 +315,26 @@ function display() {
       
       else if (Score3 > Score1 && Score3 > Score2 && Score3 > Score5 && Score3 > Score6) {
     result.innerHTML = "You are L LAWLIET! While your detective skills are simply impeccable, you couldn't survive due to plot armor. Nonetheless, you have excellent inquiry abilities and a strange affinity for sweet treats! How's that for a real detective? Even with terrible posture and clothes, you still manage to get the job down and done! Want to be a little more in his non-existent shoes? Here's some fun merch to really get going on that detective mission!: ";
-    result.innerHTML += '<a href = "https://link.amazon/B054dsJzl" >Long Socks</a> ❤︎ <a href = "https://link.amazon/B0cczz1Gy" >Pendant Necklace</a> ❤︎ <a href = "https://link.amazon/B04qD3Tsl >Collectible Figure</a>'    
+    result.innerHTML += '<a href = "https://link.amazon/B054dsJzl" >Long Socks</a> ❤︎ <a href = "https://link.amazon/B0cczz1Gy" >Pendant Necklace</a> ❤︎ <a href = "https://link.amazon/B04qD3Tsl" >Collectible Figure</a>'    
     console.log("You are a CUTIE!");
   }
 
   else if (Score5 > Score1 && Score5 > Score2 && Score5 > Score3 && Score5 > Score6) {
     result.innerHTML = "You are the EIJIRO KIRISHIMA! With a full-body rocky exterior and mushy, sweet interior, can you do wrong? With even the most unsweet guy at your side, you melt the hearts of all UA High. Even all of Tokyo! While still spending tons on hair dye, this phenomenon of a Pro-Hero CAN afford it! Ha! Want to experience the awesome manliness of Eijio Kirishima again? Here's some great merch to do just that!: ";
-    result.innerHTML += '<a href = "https://link.amazon/B01Z2sM4i" >Plushie Doll</a> ❤︎ <a href = "https://link.amazon/B0ixGdDid" >Pendant Necklace</a> ❤︎ <a href = "https://link.amazon/B07v95a1U >Super Red Hair Dye</a>'    
+    result.innerHTML += '<a href = "https://link.amazon/B01Z2sM4i" >Plushie Doll</a> ❤︎ <a href = "https://link.amazon/B0ixGdDid" >Pendant Necklace</a> ❤︎ <a href = "https://link.amazon/B07v95a1U" >Super Red Hair Dye</a>'    
 
     console.log("You are a  ROYAL ADVISOR!");
   }
 
   else if (Score6 > Score1 && Score6 > Score2 && Score6 > Score5 && Score6 > Score3) {
     result.innerHTML = "You are KILLUA ZOLDYCK! Even though we've head about million times the way your family tortured you, that doesn't negate how you always manage to torturously evicerate your opponent! With good styles, great skateboaring skills, and an even better bestfriend, you have it all figured out! What to feel just as cool, calm, and collected? Here's some merch to fill those tiny, yet powerful shoes!: ";
-    result.innerHTML += '<a href = "https://link.amazon/B0bVUCNLS" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0hFgCdM9" >Plushie Doll</a> ❤︎ <a href = "https://link.amazon/B0e7VRU6v >Tee Shirt</a>'    
+    result.innerHTML += '<a href = "https://link.amazon/B0bVUCNLS" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0hFgCdM9" >Plushie Doll</a> ❤︎ <a href = "https://link.amazon/B0e7VRU6v" >Tee Shirt</a>'    
     console.log("You are a WIZARD!");
   }
 
   else if (Score6 > Score1 && Score6 > Score5 && Score6 > Score3 && Score2 > Score1 && Score2 > Score3 && Score2 > Score5 && Score6 == Score2) {
     result.innerHTML = "You are SASUKE UCHIHA! Your dark, borading aura is more intimidating than that of your skills! While very aloof and scary, you have an affinity for a certain blonde bird-ish boy who just can't get enough of you. Nonetheless, there is hope for the Hidden Leaf you may return. Want to step into that aloof, brooding aura? Here's some merch to be just as calculated and calm!: ";
-    result.innerHTML += "https://link.amazon/B02hVJAgZ ; https://link.amazon/B05DD3nx6 ; https://link.amazon/B0h4tGdPa"
+    result.innerHTML += '<a href="https://link.amazon/B02hVJAgZ">Build Sasuke!</a> ❤︎ <a href="https://link.amazon/B05DD3nx6">Lamp</a> ❤︎ <a href="https://link.amazon/B0h4tGdPa">Funko Pop</a>';    
     console.log("You are an EXPERT TOURTURER for CRIMINALS!!");
   }
 
@@ -370,13 +370,13 @@ function display() {
 
   else if (Score1 > Score2 && Score1 > Score3 && Score1 > Score5 && Score6 > Score3 && Score6 > Score2 && Score6 > Score5 && Score1 == Score6) {
     result.innerHTML = "You are SAIKI K! Hey there, no one is buying your 'I hate my friends' act, even with Nendo. If one thing's for certain and two for sure, you would do anything to save them as much as you love coffee jelly. While coming off as aloof, you're just shy and introverted is all. You try to swat people away like the cockroaches you hate, but deep down you love everyone in your life. What a guy! Want to feel those super secret superpower vibes all over again? Let's get you some swaggy Saiki merch to do just that!: ";
-    result.innerHTML += '<a https://link.amazon/B0gkHSQRx" >Hoodie</a> ❤︎ <a href = "https://link.amazon/B03ujJyng" >Small Cosplay (Clips & Glasses)</a> ❤︎ <a href = "https://link.amazon/B02YVRXjI" >Plushie Doll</a>'
+    result.innerHTML += '<a "https://link.amazon/B0gkHSQRx" >Hoodie</a> ❤︎ <a href = "https://link.amazon/B03ujJyng" >Small Cosplay (Clips & Glasses)</a> ❤︎ <a href = "https://link.amazon/B02YVRXjI" >Plushie Doll</a>'
     console.log("You are a HARLOT!");
   }
 
   else if (Score2 > Score1 && Score2 > Score3 && Score2 > Score6 && Score5 > Score3 && Score5 > Score1 && Score5 > Score6 && Score2 == Score5) {
     result.innerHTML = "You are EREN YEAGER! While world domination was not on anyone in Marley's bingo card, you still sought revenge that you created yourself. What a twist fate, am I right? Too prideful to fail and too stubborn to quit, you were once a dreaming boy who wanted to see the sea. You became a man that wanted to conquer those that wronged you. Mikaska had to use her last shread of dignity to end you, but your will lived on through every Colossal Titan that left a footprint. What a day it was! Want to embody the vibes of a true world conqueror, even in death? Here's some merch to currated such a vibe!: ";
-    result.innerHTML += '<a https://link.amazon/B02mSeufv" >Keychain</a> ❤︎ <a href = "https://link.amazon/B00QAIVwu" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0fGIUAyD" >Plushie Doll</a>'
+    result.innerHTML += '<a href = "https://link.amazon/B02mSeufv" >Keychain</a> ❤︎ <a href = "https://link.amazon/B00QAIVwu" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0fGIUAyD" >Plushie Doll</a>'
     console.log("You are a CRIMINAL!");
   }
 
