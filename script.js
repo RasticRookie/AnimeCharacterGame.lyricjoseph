@@ -375,13 +375,13 @@ function display() {
 
   else if (Score2 > Score1 && Score2 > Score3 && Score2 > Score6 && Score5 > Score3 && Score5 > Score1 && Score5 > Score6 && Score2 == Score5) {
     result.innerHTML = "You are EREN YEAGER! While world domination was not on anyone in Marley's bingo card, you still sought revenge that you created yourself. What a twist fate, am I right? Too prideful to fail and too stubborn to quit, you were once a dreaming boy who wanted to see the sea. You became a man that wanted to conquer those that wronged you. Mikaska had to use her last shread of dignity to end you, but your will lived on through every Colossal Titan that left a footprint. What a day it was! Want to embody the vibes of a true world conqueror, even in death? Here's some merch to currated such a vibe!: ";
-    result.innerHTML += "https://link.amazon/B02mSeufv ; https://link.amazon/B00QAIVwu ; https://link.amazon/B0fGIUAyD"
+    result.innerHTML += '<a https://link.amazon/B02mSeufv" >Keychain</a> ❤︎ <a href = "https://link.amazon/B00QAIVwu" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0fGIUAyD">Plushie Doll</a>'
     console.log("You are a CRIMINAL!");
   }
 
   else if (Score2 > Score1 && Score2 > Score5 && Score2 > Score6 && Score3 > Score5 && Score3 > Score1 && Score3 > Score6 && Score2 == Score3) {
     result.innerHTML = "You are IZUKU MIDORIYA! Almost defeating a sludge villian, conquering your childhood frienemy, and saving UA High with the help of your friends more than once, you really deserved that statue more than Monama. Nonetheless, you are revered as a hero without fail. Throughout highschool, you never failed to show kindness to the weakest and courage to the strongest. That takes guts. Takes heart. Takes a strong willpower they couldn't give you by eating hair. It was always there. Want to really step into those red shoes that are hard to fill? Here's some cool merch to embody that awesome vibe! Go Beyond!!: ";
-    result.innerHTML += "https://link.amazon/B08nU9f9p ; https://link.amazon/B02bA3ZX3 ; https://link.amazon/B0hBKU7Dh"
+    result.innerHTML += '<a href = "https://link.amazon/B08nU9f9p" >Plushie Pillow</a> ❤︎ <a href = "https://link.amazon/B02bA3ZX3" >Funko Pop</a> ❤︎ <a href = "https://link.amazon/B0hBKU7Dh">Plushie Doll</a>'
     console.log("You are a !");
   }
 
