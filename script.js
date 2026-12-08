@@ -315,7 +315,7 @@ function display() {
       
       else if (Score3 > Score1 && Score3 > Score2 && Score3 > Score5 && Score3 > Score6) {
     result.innerHTML = "You are L LAWLIET! While your detective skills are simply impeccable, you couldn't survive due to plot armor. Nonetheless, you have excellent inquiry abilities and a strange affinity for sweet treats! How's that for a real detective? Even with terrible posture and clothes, you still manage to get the job down and done! Want to be a little more in his non-existent shoes? Here's some fun merch to really get going on that detective mission!: ";
-    result.innerHTML += '<a href = "https://link.amazon/B054dsJzl"></a> ; <a href = "https://link.amazon/B0cczz1Gy" ></a>  ; <a href = "https://link.amazon/B04qD3Tsl></a>'    
+    result.innerHTML += '<a href = "https://link.amazon/B054dsJzl"></a> ❤︎ <a href = "https://link.amazon/B0cczz1Gy" ></a> ❤︎ <a href = "https://link.amazon/B04qD3Tsl></a>'    
     console.log("You are a CUTIE!");
   }
 
